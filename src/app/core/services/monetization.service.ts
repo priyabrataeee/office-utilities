@@ -5,6 +5,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { MONETIZATION } from '../site.config';
 import { isAdEligiblePath } from '../data/ad-policy';
 import { PrivacyChoicesService } from './privacy-choices.service';
+import { whenPageIdle } from '../utils/idle.util';
 
 declare global {
   interface Window {
@@ -20,6 +21,7 @@ export class MonetizationService {
   private readonly destroyRef = inject(DestroyRef);
   private readonly choices = inject(PrivacyChoicesService);
   private loaderStarted = false;
+  private loaderQueued = false;
 
   constructor() {
     afterNextRender(() => {
@@ -35,13 +37,19 @@ export class MonetizationService {
   }
 
   private loadForCurrentPage(): void {
-    if (!this.adsEnabled || this.loaderStarted) return;
-    this.loaderStarted = true;
-    const script = this.doc.createElement('script');
-    script.async = true;
-    script.crossOrigin = 'anonymous';
-    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${this.adClient}`;
-    this.doc.head.appendChild(script);
+    if (!this.adsEnabled || this.loaderStarted || this.loaderQueued) return;
+    this.loaderQueued = true;
+    // Wait for page load and an idle moment so the ad script does not delay first paint.
+    whenPageIdle(this.doc.defaultView, () => {
+      this.loaderQueued = false;
+      if (!this.adsEnabled || this.loaderStarted) return;
+      this.loaderStarted = true;
+      const script = this.doc.createElement('script');
+      script.async = true;
+      script.crossOrigin = 'anonymous';
+      script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${this.adClient}`;
+      this.doc.head.appendChild(script);
+    });
   }
 
   readonly donationUrl = MONETIZATION.donationUrl;

@@ -2,6 +2,7 @@
   #fileInput
   type="file"
   class="ou-sr-only"
+  [attr.aria-label]="multiple() ? 'Choose files' : 'Choose a file'"
   [attr.accept]="acceptAttr() || null"
   [attr.multiple]="multiple() ? '' : null"
   [attr.webkitdirectory]="allowFolders() ? '' : null"

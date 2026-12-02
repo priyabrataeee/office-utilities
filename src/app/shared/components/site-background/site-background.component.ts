@@ -13,6 +13,7 @@ import {
 import { isPlatformBrowser } from '@angular/common';
 import { ThemeService } from '../../../core/services/theme.service';
 import { FogRenderer, type FogColors } from '../../../core/engines/fog.engine';
+import { whenPageIdle } from '../../../core/utils/idle.util';
 
 const SPEED = 3.5;
 
@@ -74,7 +75,11 @@ export class SiteBackgroundComponent {
 
   constructor() {
     if (!this.isBrowser) return;
-    afterNextRender(() => this.attach());
+    // Start the WebGL fog after page load so it does not delay first paint. It fades in anyway.
+    afterNextRender(() => {
+      const cancel = whenPageIdle(this.doc.defaultView, () => this.attach());
+      this.destroyRef.onDestroy(cancel);
+    });
   }
 
   private attach(): void {

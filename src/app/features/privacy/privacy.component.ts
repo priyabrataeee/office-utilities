@@ -29,7 +29,7 @@ export class PrivacyComponent {
 
   protected readonly site = SITE;
   protected readonly adsLive = MONETIZATION.adsense.enabled;
-  protected readonly updated = 'October 2026';
+  protected readonly updated = 'December 2026';
 
   protected onAdsOptOut(event: Event): void {
     this.choices.setAdsOptOut((event.target as HTMLInputElement).checked);
