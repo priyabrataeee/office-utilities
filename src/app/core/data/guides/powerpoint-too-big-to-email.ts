@@ -2,9 +2,9 @@ import type { GuideDefinition } from '../../models/guide.model';
 
 export const guide: GuideDefinition = {
   slug: 'why-your-powerpoint-is-too-big-to-email',
-  title: 'Why your PowerPoint is too big to email — and how to fix it',
+  title: 'PowerPoint too big to email? How to reduce the file size',
   summary:
-    'A deck of twenty slides should not be 80 MB. Find out exactly which images are responsible, and shrink the file without touching the design.',
+    'Find which images make a PowerPoint file so large and shrink it enough to email — free, in your browser, without uploading the deck or changing the design.',
   answer:
     'It is almost always images stored at far higher resolution than the slide displays them at, plus media left behind on deleted slides. Find which files account for the size, replace or remove those, and a deck typically drops by most of its weight.',
   keywords: [

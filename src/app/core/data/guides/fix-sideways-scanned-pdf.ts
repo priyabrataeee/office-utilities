@@ -2,9 +2,9 @@ import type { GuideDefinition } from '../../models/guide.model';
 
 export const guide: GuideDefinition = {
   slug: 'how-to-fix-a-sideways-scanned-pdf',
-  title: 'How to fix a sideways or upside-down scanned PDF',
+  title: 'How to rotate a sideways scanned PDF and save it permanently',
   summary:
-    'Rotating pages so the fix sticks in every reader and when printed — including why some documents look right on screen and come out wrong on paper.',
+    'Rotate sideways or upside-down scanned PDF pages so the fix stays in every reader and on paper — free, in your browser, with nothing uploaded.',
   answer:
     'Rotate the pages and save the result, so the rotation is written into the file itself. A reader’s own rotate button only changes your view and is not saved, which is why a document can look correct on screen and still print sideways.',
   keywords: [

@@ -2,7 +2,7 @@ import type { GuideDefinition } from '../../models/guide.model';
 
 export const guide: GuideDefinition = {
   slug: 'why-excel-dates-break-when-you-export-to-csv',
-  title: 'Why your Excel dates break when you export to CSV',
+  title: 'Excel dates changing when you save as CSV? Why, and the fix',
   summary:
     'Dates turn into numbers, days and months swap places, and leading zeros vanish. Here is what a spreadsheet actually stores in a date cell, and how to export so the other side reads it correctly.',
   answer:

@@ -67,6 +67,7 @@ import { SITE } from '../../core/site.config';
           <a routerLink="/tools">All tools</a>
           <a routerLink="/categories">Categories</a>
           <a [href]="site.repoUrl" target="_blank" rel="noopener">Source code</a>
+          <a href="https://ondevice-tools.org/" target="_blank" rel="noopener">Sister site: OnDevice Tools</a>
         </nav>
       </div>
     </footer>

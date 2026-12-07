@@ -1,7 +1,7 @@
 {
   "/": {
-    "date": "2026-10-11",
-    "hash": "2061386a3d9efd21"
+    "date": "2026-12-08",
+    "hash": "98714648641b860b"
   },
   "/about": {
     "date": "2026-09-20",
@@ -160,16 +160,16 @@
     "hash": "bde15ce4997408f8"
   },
   "/excel/data-type-detection": {
-    "date": "2026-11-20",
-    "hash": "6b6de60dbf507cc5"
+    "date": "2026-12-08",
+    "hash": "d94fd8de3d98d174"
   },
   "/excel/excel-formula-viewer": {
     "date": "2026-11-20",
     "hash": "4b05ac60302c336a"
   },
   "/excel/excel-to-csv": {
-    "date": "2026-10-11",
-    "hash": "5b94da63003c4c3c"
+    "date": "2026-12-08",
+    "hash": "7669f4e314614bf2"
   },
   "/excel/excel-to-json": {
     "date": "2026-11-20",
@@ -192,8 +192,8 @@
     "hash": "831bdf5fdb3cdb24"
   },
   "/excel/spreadsheet-cleaner": {
-    "date": "2026-11-20",
-    "hash": "ef5a2c7e923555d6"
+    "date": "2026-12-08",
+    "hash": "7b49f7ef72bcafa1"
   },
   "/excel/xlsx-creator": {
     "date": "2026-11-20",
@@ -216,16 +216,16 @@
     "hash": "43a4429efd25a2e0"
   },
   "/file/file-metadata-viewer": {
-    "date": "2026-11-20",
-    "hash": "f3b58510af6548e7"
+    "date": "2026-12-08",
+    "hash": "2897adb62ba6e756"
   },
   "/file/file-signature-checker": {
     "date": "2026-11-20",
     "hash": "668d3ed42c4e2af9"
   },
   "/file/file-size-analyzer": {
-    "date": "2026-10-09",
-    "hash": "a560f321d618d9ad"
+    "date": "2026-12-08",
+    "hash": "a23a54e57a2938aa"
   },
   "/generate": {
     "date": "2026-11-20",
@@ -276,12 +276,12 @@
     "hash": "fd1dbc9a0b83d614"
   },
   "/guides": {
-    "date": "2026-10-09",
-    "hash": "2e23413cabaf0f8e"
+    "date": "2026-12-08",
+    "hash": "7e1f087fe42c9eac"
   },
   "/guides/how-to-clean-up-a-messy-spreadsheet": {
     "date": "2026-09-06",
-    "hash": "5fdbeda3c1da049e"
+    "hash": "ab419348e3b8c149"
   },
   "/guides/how-to-compare-two-word-documents": {
     "date": "2026-09-06",
@@ -289,19 +289,19 @@
   },
   "/guides/how-to-compress-a-pdf-without-making-text-blurry": {
     "date": "2026-10-08",
-    "hash": "3cc8462d898a3067"
+    "hash": "f12284f72a577763"
   },
   "/guides/how-to-convert-images-between-png-jpg-and-webp": {
     "date": "2026-09-06",
-    "hash": "662c9ec75bd882e1"
+    "hash": "0a336cde61206e2d"
   },
   "/guides/how-to-convert-markdown-to-word-pdf-or-html": {
     "date": "2026-09-06",
-    "hash": "e7063720d0105088"
+    "hash": "0dec4e0d8fbe3bd3"
   },
   "/guides/how-to-convert-pdf-to-word-without-losing-formatting": {
     "date": "2026-09-03",
-    "hash": "771650cb74c7fd88"
+    "hash": "1185b5de0c29c392"
   },
   "/guides/how-to-convert-word-to-pdf-and-keep-your-fonts": {
     "date": "2026-09-03",
@@ -309,15 +309,15 @@
   },
   "/guides/how-to-extract-text-from-a-pdf": {
     "date": "2026-09-03",
-    "hash": "06a0bf10de75a7d2"
+    "hash": "b121c47f66f671e7"
   },
   "/guides/how-to-find-duplicate-files-on-your-computer": {
     "date": "2026-09-06",
-    "hash": "28d2c9fe20365890"
+    "hash": "2b2ec54d8eafcab6"
   },
   "/guides/how-to-fix-a-sideways-scanned-pdf": {
     "date": "2026-09-03",
-    "hash": "da56ad3096e332d5"
+    "hash": "1324eee888eb78d1"
   },
   "/guides/how-to-make-an-invoice-without-signing-up": {
     "date": "2026-09-06",
@@ -325,7 +325,7 @@
   },
   "/guides/how-to-merge-pdfs-without-uploading": {
     "date": "2026-09-03",
-    "hash": "811b0b9da4e5e176"
+    "hash": "8016eae979ddece4"
   },
   "/guides/how-to-open-docx-xlsx-and-pptx-without-microsoft-office": {
     "date": "2026-09-03",
@@ -333,23 +333,23 @@
   },
   "/guides/how-to-password-protect-a-pdf": {
     "date": "2026-09-03",
-    "hash": "57d194d0f124d3c2"
+    "hash": "f9501f5e572e1959"
   },
   "/guides/how-to-remove-metadata-from-a-document-before-sharing": {
     "date": "2026-09-03",
-    "hash": "27200e04ca543f7d"
+    "hash": "093bdbdc6907a412"
   },
   "/guides/how-to-split-a-pdf-by-chapter": {
     "date": "2026-09-03",
-    "hash": "ff19daceac2de309"
+    "hash": "7ca32eace489b2e8"
   },
   "/guides/how-to-watermark-a-pdf-and-what-it-actually-stops": {
     "date": "2026-09-06",
-    "hash": "b2e7b1790d4130ea"
+    "hash": "2d16745b96481477"
   },
   "/guides/how-to-work-with-confidential-documents-online": {
     "date": "2026-09-03",
-    "hash": "ef47e93e7c601789"
+    "hash": "23366e15cf443013"
   },
   "/guides/how-to-write-a-resume-an-ats-can-read": {
     "date": "2026-09-06",
@@ -357,19 +357,19 @@
   },
   "/guides/is-it-safe-to-use-online-pdf-converters": {
     "date": "2026-09-03",
-    "hash": "26f56eefde00fa2c"
+    "hash": "878210ec2975a363"
   },
   "/guides/what-happens-when-you-upload-a-file-to-a-converter": {
     "date": "2026-09-03",
-    "hash": "d6e02a911386587b"
+    "hash": "442b40e535b13dfc"
   },
   "/guides/why-excel-dates-break-when-you-export-to-csv": {
     "date": "2026-10-08",
-    "hash": "9989fdd3ace2195c"
+    "hash": "5082d97232435a76"
   },
   "/guides/why-your-powerpoint-is-too-big-to-email": {
     "date": "2026-10-08",
-    "hash": "0d01fa556f352dc4"
+    "hash": "924c9c4412282de1"
   },
   "/pdf": {
     "date": "2026-10-09",
@@ -400,8 +400,8 @@
     "hash": "9bf9af68ade58863"
   },
   "/pdf/organize-pdf": {
-    "date": "2026-11-20",
-    "hash": "b89996fe82aafadc"
+    "date": "2026-12-08",
+    "hash": "784e411854819eb8"
   },
   "/pdf/pdf-to-csv": {
     "date": "2026-11-20",
@@ -424,12 +424,12 @@
     "hash": "7b2841b21f917e11"
   },
   "/pdf/pdf-to-word": {
-    "date": "2026-11-20",
-    "hash": "fd9c75093e910609"
+    "date": "2026-12-08",
+    "hash": "9dd1e8ebff3f7221"
   },
   "/pdf/protect-pdf": {
-    "date": "2026-11-20",
-    "hash": "06284f81f3912f1d"
+    "date": "2026-12-08",
+    "hash": "a84b98e2a58a48c5"
   },
   "/pdf/remove-watermark-from-pdf": {
     "date": "2026-11-20",
@@ -440,8 +440,8 @@
     "hash": "982c7114c2b6c6ee"
   },
   "/pdf/rotate-pdf": {
-    "date": "2026-11-20",
-    "hash": "fb1cecc68810a300"
+    "date": "2026-12-08",
+    "hash": "5cb22dd50d9f86e7"
   },
   "/pdf/sign-pdf": {
     "date": "2026-11-20",
@@ -460,8 +460,8 @@
     "hash": "1f4a9d525c625934"
   },
   "/powerpoint/extract-images-from-powerpoint": {
-    "date": "2026-11-20",
-    "hash": "8cc0d8e3f457942d"
+    "date": "2026-12-08",
+    "hash": "d6ff08ec308ad1e3"
   },
   "/powerpoint/extract-text-from-powerpoint": {
     "date": "2026-11-20",
@@ -472,16 +472,16 @@
     "hash": "2c1c4dc0df3e9126"
   },
   "/powerpoint/powerpoint-to-pdf": {
-    "date": "2026-11-20",
-    "hash": "ff12e76ac1afa222"
+    "date": "2026-12-08",
+    "hash": "de0b39f2a68f84ce"
   },
   "/powerpoint/pptx-creator": {
     "date": "2026-11-20",
     "hash": "5188a59561200435"
   },
   "/powerpoint/slide-selector": {
-    "date": "2026-11-20",
-    "hash": "22e051f8c36549df"
+    "date": "2026-12-08",
+    "hash": "7d9e15e853037fe3"
   },
   "/privacy": {
     "date": "2026-12-02",
@@ -524,8 +524,8 @@
     "hash": "298a875bfebe41d9"
   },
   "/view/pdf-viewer": {
-    "date": "2026-11-20",
-    "hash": "61f21eeda0eb8abc"
+    "date": "2026-12-08",
+    "hash": "a8c0a321fe515196"
   },
   "/view/powerpoint-viewer": {
     "date": "2026-11-20",
@@ -568,8 +568,8 @@
     "hash": "7d4e16c0e7e5db93"
   },
   "/word/word-metadata-viewer": {
-    "date": "2026-11-20",
-    "hash": "7c5a024fe2071d4a"
+    "date": "2026-12-08",
+    "hash": "a149c2f702cb6d7f"
   },
   "/word/word-to-html": {
     "date": "2026-11-20",

@@ -2,7 +2,7 @@ import type { GuideDefinition } from '../../models/guide.model';
 
 export const guide: GuideDefinition = {
   slug: 'how-to-work-with-confidential-documents-online',
-  title: 'How to work with confidential documents safely online',
+  title: 'How to handle confidential documents safely online',
   summary:
     'A practical routine for handling contracts, payslips and client files with online tools — what to check before you start, what to strip before you share, and where the real leaks happen.',
   answer:

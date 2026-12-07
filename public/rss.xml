@@ -5,7 +5,7 @@
     <link>https://office-utilities.org/guides</link>
     <description>In-depth guides on document privacy, PDF tools, Office formats, and browser-based file utilities.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:32:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:08:54 GMT</lastBuildDate>
     <atom:link href="https://office-utilities.org/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>How to write a résumé an ATS can actually read</title>
@@ -96,7 +96,7 @@
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
     <item>
-      <title>How to work with confidential documents safely online</title>
+      <title>How to handle confidential documents safely online</title>
       <link>https://office-utilities.org/guides/how-to-work-with-confidential-documents-online</link>
       <guid isPermaLink="true">https://office-utilities.org/guides/how-to-work-with-confidential-documents-online</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
@@ -136,7 +136,7 @@
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
     <item>
-      <title>Why your Excel dates break when you export to CSV</title>
+      <title>Excel dates changing when you save as CSV? Why, and the fix</title>
       <link>https://office-utilities.org/guides/why-excel-dates-break-when-you-export-to-csv</link>
       <guid isPermaLink="true">https://office-utilities.org/guides/why-excel-dates-break-when-you-export-to-csv</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
@@ -160,11 +160,11 @@
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
     <item>
-      <title>Why your PowerPoint is too big to email — and how to fix it</title>
+      <title>PowerPoint too big to email? How to reduce the file size</title>
       <link>https://office-utilities.org/guides/why-your-powerpoint-is-too-big-to-email</link>
       <guid isPermaLink="true">https://office-utilities.org/guides/why-your-powerpoint-is-too-big-to-email</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
-      <description>A deck of twenty slides should not be 80 MB. Find out exactly which images are responsible, and shrink the file without touching the design.</description>
+      <description>Find which images make a PowerPoint file so large and shrink it enough to email — free, in your browser, without uploading the deck or changing the design.</description>
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
     <item>
@@ -184,11 +184,11 @@
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
     <item>
-      <title>How to fix a sideways or upside-down scanned PDF</title>
+      <title>How to rotate a sideways scanned PDF and save it permanently</title>
       <link>https://office-utilities.org/guides/how-to-fix-a-sideways-scanned-pdf</link>
       <guid isPermaLink="true">https://office-utilities.org/guides/how-to-fix-a-sideways-scanned-pdf</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Rotating pages so the fix sticks in every reader and when printed — including why some documents look right on screen and come out wrong on paper.</description>
+      <description>Rotate sideways or upside-down scanned PDF pages so the fix stays in every reader and on paper — free, in your browser, with nothing uploaded.</description>
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
   </channel>
