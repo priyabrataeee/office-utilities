@@ -1,12 +1,12 @@
 query,intent,monthly volume,difficulty,target URL,status,current position,last checked
 office utility,brand,not verified,not verified,/,live,7.8,2026-12-08
-how to convert pdf to word without losing formatting,informational,not verified,not verified,/guides/how-to-convert-pdf-to-word-without-losing-formatting,live,73.1,2026-12-08
+how to convert pdf to word without losing formatting,informational,1300 (Keywordtool.io, worldwide),not verified,/guides/how-to-convert-pdf-to-word-without-losing-formatting,live,73.1,2026-12-31
 pdf to docx without losing format,informational,not verified,not verified,/guides/how-to-convert-pdf-to-word-without-losing-formatting,live,83.8,2026-12-08
 convert pdf to word keep formatting,informational,not verified,not verified,/guides/how-to-convert-pdf-to-word-without-losing-formatting,live,75.1,2026-12-08
 convert pdf to word without losing formatting,informational,not verified,not verified,/guides/how-to-convert-pdf-to-word-without-losing-formatting,live,78.8,2026-12-08
 pdf to word without losing formatting,informational,not verified,not verified,/guides/how-to-convert-pdf-to-word-without-losing-formatting,live,77.7,2026-12-08
 docx viewer,tool,not verified,not verified,/view/word-viewer,live,59.0,2026-12-08
-payslip generator,tool,not verified,not verified,/generate/salary-slip-generator,live,80.2,2026-12-08
+payslip generator,tool,260 (LinkDR, stale: snapshot 2025-12-26),not verified,/generate/salary-slip-generator,live,80.2,2026-12-31
 salary slip generator,tool,not verified,not verified,/generate/salary-slip-generator,live,58.5,2026-12-08
 generate pay slip,tool,not verified,not verified,/generate/salary-slip-generator,live,76.5,2026-12-08
 free payslip generator,tool,not verified,not verified,/generate/salary-slip-generator,live,81.6,2026-12-08
