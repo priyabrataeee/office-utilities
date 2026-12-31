@@ -1,7 +1,7 @@
 {
   "/": {
-    "date": "2026-12-08",
-    "hash": "98714648641b860b"
+    "date": "2026-12-31",
+    "hash": "da884968e1d5302b"
   },
   "/about": {
     "date": "2026-09-20",
@@ -52,8 +52,8 @@
     "hash": "5672629d2301c3ee"
   },
   "/convert/image-converter": {
-    "date": "2026-11-20",
-    "hash": "14226e6dd22dd314"
+    "date": "2026-12-31",
+    "hash": "52bf1a89d616dccc"
   },
   "/convert/jpg-to-png": {
     "date": "2026-11-20",
@@ -168,8 +168,8 @@
     "hash": "4b05ac60302c336a"
   },
   "/excel/excel-to-csv": {
-    "date": "2026-12-08",
-    "hash": "7669f4e314614bf2"
+    "date": "2026-12-31",
+    "hash": "dce3a6104bc8d606"
   },
   "/excel/excel-to-json": {
     "date": "2026-11-20",
@@ -272,16 +272,16 @@
     "hash": "97180d2770b33f11"
   },
   "/generate/salary-slip-generator": {
-    "date": "2026-11-20",
-    "hash": "fd1dbc9a0b83d614"
+    "date": "2026-12-31",
+    "hash": "3e2240b216143d9b"
   },
   "/guides": {
-    "date": "2026-12-08",
-    "hash": "7e1f087fe42c9eac"
+    "date": "2026-12-31",
+    "hash": "a8137ba9db933de5"
   },
   "/guides/how-to-clean-up-a-messy-spreadsheet": {
     "date": "2026-09-06",
-    "hash": "ab419348e3b8c149"
+    "hash": "dbdd3c0ac853e700"
   },
   "/guides/how-to-compare-two-word-documents": {
     "date": "2026-09-06",
@@ -289,19 +289,19 @@
   },
   "/guides/how-to-compress-a-pdf-without-making-text-blurry": {
     "date": "2026-10-08",
-    "hash": "f12284f72a577763"
+    "hash": "8639ef03712720ae"
   },
   "/guides/how-to-convert-images-between-png-jpg-and-webp": {
     "date": "2026-09-06",
-    "hash": "0a336cde61206e2d"
+    "hash": "949eace544dcfada"
   },
   "/guides/how-to-convert-markdown-to-word-pdf-or-html": {
     "date": "2026-09-06",
-    "hash": "0dec4e0d8fbe3bd3"
+    "hash": "c9dde90fd9585e84"
   },
   "/guides/how-to-convert-pdf-to-word-without-losing-formatting": {
     "date": "2026-09-03",
-    "hash": "1185b5de0c29c392"
+    "hash": "dfbdcd54f082e0bf"
   },
   "/guides/how-to-convert-word-to-pdf-and-keep-your-fonts": {
     "date": "2026-09-03",
@@ -309,7 +309,7 @@
   },
   "/guides/how-to-extract-text-from-a-pdf": {
     "date": "2026-09-03",
-    "hash": "b121c47f66f671e7"
+    "hash": "8279565ff2f87350"
   },
   "/guides/how-to-find-duplicate-files-on-your-computer": {
     "date": "2026-09-06",
@@ -333,7 +333,7 @@
   },
   "/guides/how-to-password-protect-a-pdf": {
     "date": "2026-09-03",
-    "hash": "f9501f5e572e1959"
+    "hash": "68d71468dff8d60d"
   },
   "/guides/how-to-remove-metadata-from-a-document-before-sharing": {
     "date": "2026-09-03",
@@ -345,11 +345,11 @@
   },
   "/guides/how-to-watermark-a-pdf-and-what-it-actually-stops": {
     "date": "2026-09-06",
-    "hash": "2d16745b96481477"
+    "hash": "bb5d078d8375dc32"
   },
   "/guides/how-to-work-with-confidential-documents-online": {
     "date": "2026-09-03",
-    "hash": "23366e15cf443013"
+    "hash": "aeb261e0bc59208f"
   },
   "/guides/how-to-write-a-resume-an-ats-can-read": {
     "date": "2026-09-06",
@@ -357,7 +357,7 @@
   },
   "/guides/is-it-safe-to-use-online-pdf-converters": {
     "date": "2026-09-03",
-    "hash": "878210ec2975a363"
+    "hash": "8a419710420cbd35"
   },
   "/guides/what-happens-when-you-upload-a-file-to-a-converter": {
     "date": "2026-09-03",
@@ -365,11 +365,11 @@
   },
   "/guides/why-excel-dates-break-when-you-export-to-csv": {
     "date": "2026-10-08",
-    "hash": "5082d97232435a76"
+    "hash": "c0172f0ea926b4dd"
   },
   "/guides/why-your-powerpoint-is-too-big-to-email": {
     "date": "2026-10-08",
-    "hash": "924c9c4412282de1"
+    "hash": "68b7701b5081e16d"
   },
   "/pdf": {
     "date": "2026-10-09",
@@ -424,12 +424,12 @@
     "hash": "7b2841b21f917e11"
   },
   "/pdf/pdf-to-word": {
-    "date": "2026-12-08",
-    "hash": "9dd1e8ebff3f7221"
+    "date": "2026-12-31",
+    "hash": "5b6a49d2010dee44"
   },
   "/pdf/protect-pdf": {
-    "date": "2026-12-08",
-    "hash": "a84b98e2a58a48c5"
+    "date": "2026-12-31",
+    "hash": "90d6d8b082410adc"
   },
   "/pdf/remove-watermark-from-pdf": {
     "date": "2026-11-20",
@@ -452,8 +452,8 @@
     "hash": "364f745fdd9fb58c"
   },
   "/pdf/unlock-pdf": {
-    "date": "2026-11-20",
-    "hash": "32b38f4f764f80da"
+    "date": "2026-12-31",
+    "hash": "edc1475557a16ad5"
   },
   "/powerpoint": {
     "date": "2026-11-20",
@@ -524,8 +524,8 @@
     "hash": "298a875bfebe41d9"
   },
   "/view/pdf-viewer": {
-    "date": "2026-12-08",
-    "hash": "a8c0a321fe515196"
+    "date": "2026-12-31",
+    "hash": "fafb89fcbdad811c"
   },
   "/view/powerpoint-viewer": {
     "date": "2026-11-20",

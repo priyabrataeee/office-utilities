@@ -4,7 +4,7 @@ export const guide: GuideDefinition = {
   slug: 'what-happens-when-you-upload-a-file-to-a-converter',
   title: 'What actually happens when you upload a file to a converter',
   summary:
-    'A step-by-step account of where your document goes after you press the button, why "deleted after one hour" is harder than it sounds, and which claims you can verify yourself.',
+    'An account of where your document goes after you press the button, why "deleted after one hour" is harder than it sounds, and which claims you can check.',
   answer:
     'Your file is copied over the network to a server, written to disk, processed, and left in place until a cleanup job removes it. Along the way it usually passes through a CDN and gets captured in logs and backups, which is why deletion is more complicated than a single delete call.',
   keywords: [

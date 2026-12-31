@@ -5,7 +5,7 @@
     <link>https://office-utilities.org/guides</link>
     <description>In-depth guides on document privacy, PDF tools, Office formats, and browser-based file utilities.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:08:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:55:00 GMT</lastBuildDate>
     <atom:link href="https://office-utilities.org/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>How to write a résumé an ATS can actually read</title>
@@ -92,7 +92,7 @@
       <link>https://office-utilities.org/guides/what-happens-when-you-upload-a-file-to-a-converter</link>
       <guid isPermaLink="true">https://office-utilities.org/guides/what-happens-when-you-upload-a-file-to-a-converter</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
-      <description>A step-by-step account of where your document goes after you press the button, why &quot;deleted after one hour&quot; is harder than it sounds, and which claims you can verify yourself.</description>
+      <description>An account of where your document goes after you press the button, why &quot;deleted after one hour&quot; is harder than it sounds, and which claims you can check.</description>
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
     <item>
@@ -176,7 +176,7 @@
       <author>priyabrata.saha@office-utilities.org (Priyabrata Saha)</author>
     </item>
     <item>
-      <title>How to password-protect a PDF (and what that actually protects)</title>
+      <title>How to password-protect a PDF (and what that protects)</title>
       <link>https://office-utilities.org/guides/how-to-password-protect-a-pdf</link>
       <guid isPermaLink="true">https://office-utilities.org/guides/how-to-password-protect-a-pdf</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
