@@ -14,7 +14,7 @@ export const guide: GuideDefinition = {
     'client confidentiality documents',
     'redact and share documents safely',
   ],
-  tools: ['docx-metadata', 'protect-pdf', 'file-metadata', 'pdf-to-word'],
+  tools: ['docx-metadata', 'protect-pdf', 'file-metadata', 'pdf-to-word', 'salary-slip-generator'],
   published: '2026-09-03',
   body: [
     {

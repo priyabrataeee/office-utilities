@@ -2,7 +2,7 @@ import type { GuideDefinition } from '../../models/guide.model';
 
 export const guide: GuideDefinition = {
   slug: 'how-to-password-protect-a-pdf',
-  title: 'How to password-protect a PDF (and what that actually protects)',
+  title: 'How to password-protect a PDF (and what that protects)',
   summary:
     'The difference between the two PDF passwords, what permissions really enforce, and an honest account of what encryption does and does not protect you from.',
   answer:

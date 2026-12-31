@@ -93,7 +93,7 @@ export class HomeComponent {
     inject(DestroyRef).onDestroy(() => this.chroma.show(null));
 
     this.seo.apply({
-      title: 'Free PDF, Word & Excel Tools — No Uploads',
+      title: 'Free PDF, Word & Excel Tools, No Uploads',
       description: SITE.description,
       path: '/',
       keywords: [
