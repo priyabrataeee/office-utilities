@@ -1339,6 +1339,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
 
   'salary-slip-generator': {
     about: [
+      'To make a payslip online for free, enter the employee, the earnings and the deductions. The net pay is calculated from those items, and the slip is generated in your browser, so the details are not uploaded.',
       'A payslip is among the most sensitive documents a small employer produces, and it is needed every month for every person.',
       'Employee details, earnings, deductions, employer contributions and net pay.',
     ],
