@@ -1345,6 +1345,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     ],
     howItWorks: [
       'Earnings and deductions are itemised separately and the net figure is computed from them, so the slip shows the arithmetic rather than asserting a total. That is what makes a payslip answer questions instead of prompting them.',
+      'Worked example (illustrative figures, not a real slip): a basic salary of 2,500.00 and an allowance of 500.00 give gross earnings of 3,000.00. Deductions of 300.00 leave a net pay of 2,700.00, and the slip shows each line so the total can be checked.',
       'Everything stays in this browser: the slip is generated here, and the form is kept as a local draft until you reset it. A payslip carries a person’s full name, salary, deductions and often their tax and bank identifiers together on one page — the combination that makes it worth more to an attacker than most documents a business handles.',
       'Statutory requirements for what a payslip must show vary by country and by employment type. This produces the document; whether it satisfies your jurisdiction’s rules is worth confirming against them.',
     ],

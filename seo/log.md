@@ -6,3 +6,4 @@
 - 2026-12-31: Password-protect guide title shortened to 54 characters. https://office-utilities.org/guides/how-to-password-protect-a-pdf
 - 2026-12-31: Upload guide description shortened to 153 characters. https://office-utilities.org/guides/what-happens-when-you-upload-a-file-to-a-converter
 - 2026-12-31: Payslip tool page: answer-first paragraph added. https://office-utilities.org/generate/salary-slip-generator
+- 2027-01-02: Payslip tool page: worked example added (illustrative figures). https://office-utilities.org/generate/salary-slip-generator
